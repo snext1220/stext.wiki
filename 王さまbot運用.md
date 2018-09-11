@@ -10,7 +10,7 @@
 + シナリオ制作者から素案を戴いたものを、王さまbotらしく＆ネタなど付与して告知
 + ただし、外部シナリオ制作者の場合は、自分で一から作成してしまう場合も
 + 検索ヒット率向上のために、「ソーサリアン Text」「#falcom」「#stext」などは付与（但し、文字数不足の場合は「#stext」外すことも）
-+ URLは基本、「http://www.web-deli.com/sorcerian/next/stext.aspx」で統一
++ URLは基本、「http://www.web-deli.com/sorcerian/next/stext.aspx 」で統一
 + 画像は関連するものをできる限り入れているが、結構気まぐれ
 + 新機能については、August Update以降はできるだけ機能単体にわけて、具体的な内容紹介をしています
 
