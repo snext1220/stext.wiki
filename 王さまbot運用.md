@@ -25,10 +25,12 @@
 
 過去の成果物についても見てもらう目的で、以前の成果物紹介を中心に、ツイ登録しています。
 
-<a href="https://1drv.ms/u/s!AoLnW1UCwjdIxwgboUU8KpQ66Ujs"><img src="https://user-images.githubusercontent.com/42646342/46345009-f21d0580-c67d-11e8-862f-52c1cdf89e28.png"  width="320px"></a>
-
 + 以下で管理中（https://twittbot.net/ ）
 + 最新のbotデータは、Excelで管理（OneDrive上、［ソーサリアンNext関連］－［Bot］－［bot.xlsx］）
+    + 下記画像に編集方法を載せています（サムネクリックで原寸サイズ表示）
+
+　　　　<a href="https://1drv.ms/u/s!AoLnW1UCwjdIxwgboUU8KpQ66Ujs"><img src="https://user-images.githubusercontent.com/42646342/46345009-f21d0580-c67d-11e8-862f-52c1cdf89e28.png"  width="320px"></a>
+
 + 自動ツイで利用する画像は、別垢（https://twitter.com/snext1220_up ）で管理
 + クォータ位のスパン（現在の最終更新は2018/6上旬）で、過去の告知ツイートをもとにツイートを作成（対象はシナ、Util、システム機能）
 + ただし、他の皆さんからツイートを募ることも
