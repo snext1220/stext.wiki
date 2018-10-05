@@ -49,6 +49,14 @@
 ※closeはページ末尾のボタンから可能です。
 https://1drv.ms/u/s!AoLnW1UCwjdIxwkF1vRHjCDFC5X5
 
+# Milestones
+
++ 複数のIssueを管理するための機能です。Monthly Updateを束ねるために利用します。テスト対象を識別するためにご利用ください。
++ Milestonesの設定はConfirmedに昇格する際に管理人が付与します。
++ たとえば、December Updateは以下のようにまとめています（https://github.com/snext1220/stext/milestone/2 ）
++ 期限（due）はテストの期限を示しています。
++ その他、Monthly Updateとしての備考などはMileStonesとしてメモしたいと思います。
+
 # 本文
 
 ## 全般
