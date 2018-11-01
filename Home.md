@@ -4,7 +4,7 @@ Welcome to the stext wiki!
 + Playground（ http://www.web-deli.com/sorcerian/next/playground.aspx ）
 + プレイヤー向けマニュアル（ https://sorcerian.hateblo.jp/entries/2017/12/20 ）
 + 開発者向けマニュアル（ https://sorcerian.hateblo.jp/entries/2017/12/21 ）
-+ SGMLリファレンス（ https://sorcerian.hateblo.jp/entry/2018/11/01/211745 ）
++ シナリオ開発リファレンス（ https://sorcerian.hateblo.jp/entry/2018/11/01/211745 ）
 + GBAT to STextリファレンス（ https://sorcerian.hateblo.jp/entries/2018/01/31 ）
 + 更新履歴（ https://github.com/snext1220/stext/releases ）
 + GitHub Pages：開発版STextプレビュー（ https://snext1220.github.io/stext/ ）
