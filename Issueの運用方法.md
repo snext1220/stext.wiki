@@ -89,6 +89,8 @@ https://1drv.ms/u/s!AoLnW1UCwjdIxwkF1vRHjCDFC5X5
 ---
 #### シナリオ名
 
++ 対象のシナリオ名をお願いします。
+
 #### 問題を再現できるSGMLコードの例
 
 + 既にUpされているコードであれば、具体的なscene、enemyなどのidを併記ください。
