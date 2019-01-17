@@ -7,4 +7,5 @@ Welcome to the stext wiki!
 + シナリオ開発リファレンス（ https://sorcerian.hateblo.jp/entry/2018/11/01/211745 ）
 + GBAT to STextリファレンス（ https://sorcerian.hateblo.jp/entries/2018/01/31 ）
 + 更新履歴（ https://github.com/snext1220/stext/releases ）
++ 運用掲示板（ https://github.com/snext1220/snext-management ）
 + GitHub Pages：開発版STextプレビュー（ https://snext1220.github.io/stext/ ）
