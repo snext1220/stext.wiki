@@ -2,6 +2,7 @@ Welcome to the stext wiki!
 
 + ソーサリアン Text公式ページ（ http://www.web-deli.com/sorcerian/next/stext.aspx ）
 + Playground（ http://www.web-deli.com/sorcerian/next/playground.aspx ）
++ Playground Developing ( https://snext1220.github.io/stext/playground/ )
 + プレイヤー向けマニュアル（ https://sorcerian.hateblo.jp/entries/2017/12/20 ）
 + 開発者向けマニュアル（ https://sorcerian.hateblo.jp/entries/2017/12/21 ）
 + シナリオ開発リファレンス（ https://sorcerian.hateblo.jp/entry/2018/11/01/211745 ）
