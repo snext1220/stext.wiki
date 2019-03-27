@@ -10,3 +10,4 @@ Welcome to the stext wiki!
 + 更新履歴（ https://github.com/snext1220/stext/releases ）
 + 運用掲示板（ https://github.com/snext1220/snext-management ）
 + GitHub Pages：開発版STextプレビュー（ https://snext1220.github.io/stext/ ）
++ GitHub Pages：New Playground（ https://snext1220.github.io/stext/playground/ ）
