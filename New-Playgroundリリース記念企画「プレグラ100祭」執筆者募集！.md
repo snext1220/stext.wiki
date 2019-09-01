@@ -6,7 +6,7 @@
 原作30年を記念して、有志によって作成されました。詳しくは、こちらを参照下さい。
 - https://www.web-deli.com/sorcerian/next/stext.aspx
 
-※2）New Playgroundとは、ブラウザー上で動作するシナリオ実行環境のことです。シナリオのストーリー全体の流れをフローチャートで確認しながらシナリオを作成することができます。詳しくは、こちらを参照下さい。
+※2）「New Playground」（略称：プレグラ）とは、ブラウザー上で動作するシナリオ実行環境のことです。シナリオのストーリー全体の流れをフローチャートで確認しながらシナリオを作成することができます。詳しくは、こちらを参照下さい。
 + https://sorcerian.hateblo.jp/entries/2018/01/25
 + https://www.web-deli.com/sorcerian/text/playground.aspx
 
@@ -15,7 +15,7 @@
 ***
 ### 概要
 
-「プレグラ100祭（正式名称：Playground100祭）」は、以下のような内容の企画です。
+「**プレグラ100祭**（正式名称：Playground100祭）」は、以下のような内容の企画です。
 
 + New Playgroundを使ってシナリオを作成します
 + シナリオのテーマは、自由（フリーテーマ）です
@@ -27,7 +27,7 @@
 
 + New Playgroundを使ってシナリオを作成すること
   + シナリオの元となる文章は、メモ帳などのテキストエディターを使用しても構いません
-+ シナリオのテーマは、自由（フリーテーマ）
++ シナリオのテーマは自由（フリーテーマ）
 + 分量は80～150パラグラフ
   + 大まかな目安なので、この範囲でなくても構いません
 + その他詳細は、応募後にご説明いたします
@@ -36,8 +36,8 @@
 ***
 ### サンプルシナリオの確認
 
-+ サンプルシナリオは、New Playground（https://www.web-deli.com/sorcerian/text/playground.aspx ）の「テンプレートを選択＞20sceneサンプル」等から確認できます。
-+ 今までに公開されているスタッフ作、参加者様のシナリオはこちら（https://www.web-deli.com/sorcerian/text/scena.aspx ）
++ サンプルシナリオは、New Playground（https://www.web-deli.com/sorcerian/text/playground.aspx ）の「テンプレートを選択＞20sceneサンプル」等から確認できます
++ 今までに公開されているスタッフ作・参加者様作のシナリオはこちら（https://www.web-deli.com/sorcerian/text/scena.aspx ）
 
 **※「作成したシナリオの保存・ダウンロード方法」と「保存したシナリオを読み込む方法」は[こちら](https://github.com/snext1220/stext/wiki/_new#作成したシナリオの保存ダウンロード方法)をご参照ください**
 
@@ -52,7 +52,7 @@
 ***
 ### 応募方法
 
-+ [王さまbot](https://twitter.com/snext1220)に対して、参加の旨をリプ、もしくはダイレクトメッセージしてください。
++ [王さまbot](https://twitter.com/snext1220)に対して、参加の旨をリプ、もしくはダイレクトメッセージしてください
 + 応募締め切りは特にありません（常時募集中）
 
 **ご不明な点は何なりと王さまbotまでお問い合わせください！**
