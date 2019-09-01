@@ -37,6 +37,7 @@
 ### サンプルシナリオの確認
 
 + サンプルシナリオは、New Playground（https://www.web-deli.com/sorcerian/text/playground.aspx ）の「テンプレートを選択＞20sceneサンプル」等から確認できます。
++ 今までに公開されているスタッフ作、参加者様のシナリオはこちら（https://www.web-deli.com/sorcerian/text/scena.aspx ）
 
 **※「作成したシナリオの保存・ダウンロード方法」と「保存したシナリオを読み込む方法」は[こちら](https://github.com/snext1220/stext/wiki/_new#作成したシナリオの保存ダウンロード方法)をご参照ください**
 
@@ -58,7 +59,8 @@
 
 ***
 ### 今までのSText企画
-https://www.web-deli.com/sorcerian/text/recruit.aspx#basic
++ 現在募集中のシナリオ企画（https://www.web-deli.com/sorcerian/text/recruit.aspx#basic ）
++ 現在公開中のシナリオ一覧（https://www.web-deli.com/sorcerian/text/scena.aspx ）
 
 #### ミニミニ30祭（現在募集中！）
 ![text_mini_bosyutopbanner](https://user-images.githubusercontent.com/42646342/64076170-4dc39900-ccfc-11e9-87a3-b2c1481c8397.png)
