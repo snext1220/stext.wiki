@@ -83,7 +83,7 @@
 ### 保存したシナリオを読み込む方法
 **※パソコンに保存した場合**
 
-+ ① ![pg_filter](https://user-images.githubusercontent.com/42646342/64076686-c299d180-cd02-11e9-8a93-44cd26d1c6a6.png)（シナリオをインポート）を選択します
++ ① ![pg_filter](https://user-images.githubusercontent.com/42646342/64076686-c299d180-cd02-11e9-8a93-44cd26d1c6a6.png)（シナリオをインポート）をクリックします
 + ②「scenario.xml」を選択して「開く」をクリックします
 + ③シナリオの作成を再開できます
 
