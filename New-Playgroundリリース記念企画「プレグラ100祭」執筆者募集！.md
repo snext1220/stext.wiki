@@ -8,7 +8,7 @@
 
 ※2）New Playgroundとは、ブラウザー上で動作するシナリオ実行環境のことです。シナリオのストーリー全体の流れをフローチャートで確認しながらシナリオを作成することができます。詳しくは、こちらを参照下さい。
 + https://sorcerian.hateblo.jp/entries/2018/01/25
-+ https://snext1220.github.io/stext/playground/
++ https://www.web-deli.com/sorcerian/text/playground.aspx
 
 ![NewPlayground_02](https://user-images.githubusercontent.com/42646342/64076293-0dfdb100-ccfe-11e9-8fb8-c3e6d5623480.png)
 
@@ -36,7 +36,7 @@
 ***
 ### サンプルシナリオの確認
 
-+ サンプルシナリオは、New Playground（https://snext1220.github.io/stext/playground/ ）の「テンプレートを選択＞20sceneサンプル」等から確認できます。
++ サンプルシナリオは、New Playground（https://www.web-deli.com/sorcerian/text/playground.aspx ）の「テンプレートを選択＞20sceneサンプル」等から確認できます。
 
 **※「作成したシナリオの保存・ダウンロード方法」と「保存したシナリオを読み込む方法」は[こちら](https://github.com/snext1220/stext/wiki/_new#作成したシナリオの保存ダウンロード方法)をご参照ください**
 
