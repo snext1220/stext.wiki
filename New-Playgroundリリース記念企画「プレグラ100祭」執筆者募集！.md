@@ -2,6 +2,8 @@
 **ソーサリアン Text（※1）では、New Playground（※2）リリースを記念して、100シーンの中編ゲームブックを作成中です。
 ご一緒に執筆くださる方を募集しています。**
 
+![stext_pg100_bosyutopbanner](https://user-images.githubusercontent.com/42646342/64470505-09fae480-d17f-11e9-98b6-53daa518e905.png)
+
 ※1）「ソーサリアンText」（略称：SText）は、原作ソーサリアンの世界を古典的なゲームブックの形式で再現しようという試みです。
 原作30年を記念して、有志によって作成されました。詳しくは、こちらを参照下さい。
 - https://www.web-deli.com/sorcerian/next/stext.aspx
