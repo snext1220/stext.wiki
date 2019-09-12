@@ -44,7 +44,7 @@
 + サンプルシナリオは、New Playground（https://www.web-deli.com/sorcerian/text/playground.aspx ）の「テンプレートを選択＞20sceneサンプル」等から確認できます
 + 今までに公開されているスタッフ作・参加者様作のシナリオはこちら（https://www.web-deli.com/sorcerian/text/scena.aspx ）
 
-**※「作成したシナリオの保存・ダウンロード方法」と「保存したシナリオを読み込む方法」は[こちら](https://github.com/snext1220/stext/wiki/_new#作成したシナリオの保存ダウンロード方法)をご参照ください**
+**※「作成したシナリオの保存・ダウンロード方法」と「保存したシナリオを読み込む方法」は[こちら](https://github.com/snext1220/stext/wiki/New-Playground%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E8%A8%98%E5%BF%B5%E4%BC%81%E7%94%BB%E3%80%8C%E3%83%97%E3%83%AC%E3%82%B0%E3%83%A9100%E7%A5%AD%E3%80%8D%E5%9F%B7%E7%AD%86%E8%80%85%E5%8B%9F%E9%9B%86%EF%BC%81#%E4%BD%9C%E6%88%90%E3%81%97%E3%81%9F%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%81%AE%E4%BF%9D%E5%AD%98%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%96%B9%E6%B3%95)をご参照ください**
 
 ***
 ### 公開予定
