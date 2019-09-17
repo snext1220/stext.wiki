@@ -36,13 +36,13 @@
 + その他詳細は、応募後にご説明いたします
   + 「New Playgroundの使い方が分からない」などお悩みの場合も気軽にスタッフにご相談ください
 
+**※New Playgroundの機能については、[ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)をご参照ください**
+
 ***
 ### サンプルシナリオの確認
 
 + サンプルシナリオは、「[New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)」の「テンプレートを選択＞20sceneサンプル」等から確認できます
 + [今までに公開されているスタッフ作・参加者様作のシナリオ](https://www.web-deli.com/sorcerian/text/scena.aspx)
-
-**※New Playgroundの使い方については、[ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)をご参照ください**
 
 ***
 ### 公開予定
