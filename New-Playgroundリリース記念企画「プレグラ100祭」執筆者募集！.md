@@ -6,20 +6,20 @@
 
 ※1）「ソーサリアンText」（略称：SText）は、原作ソーサリアンの世界を古典的なゲームブックの形式で再現しようという試みです。
 原作30年を記念して、有志によって作成されました。詳しくは、こちらを参照下さい。
-- https://www.web-deli.com/sorcerian/next/stext.aspx
++ [SORCERIAN Text（サイト）](https://www.web-deli.com/sorcerian/next/stext.aspx)
 
 ※2）「New Playground」（略称：プレグラ）とは、ブラウザー上で動作するシナリオ実行環境のことです。シナリオのストーリー全体の流れをフローチャートで確認しながらシナリオを作成することができます。詳しくは、こちらを参照下さい。
-+ https://sorcerian.hateblo.jp/entries/2018/01/25
-+ https://www.web-deli.com/sorcerian/text/playground.aspx
++ [ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)
++ [New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)
 
 ![NewPlayground_02](https://user-images.githubusercontent.com/42646342/64076293-0dfdb100-ccfe-11e9-8fb8-c3e6d5623480.png)
 
 ***
 ### 概要
 
-「**プレグラ100祭**（正式名称：Playground100祭）」は、以下のような内容の企画です。
+「**[プレグラ100祭](https://www.web-deli.com/sorcerian/text/recruit.aspx#pg100)**（正式名称：Playground100祭）」は、以下のような内容の企画です。
 
-+ New Playgroundやテキストエディターなどのツールを使ってシナリオを作成します
++ [New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)やテキストエディターなどのツールを使ってシナリオを作成します
 + シナリオのテーマは、自由（フリーテーマ）です
 + シナリオの長さは、80～150パラグラフ程度（中編）です
 + 企画参加者様は、常時募集しています（いつでも参加OKです）
@@ -39,10 +39,10 @@
 ***
 ### サンプルシナリオの確認
 
-+ サンプルシナリオは、New Playground（https://www.web-deli.com/sorcerian/text/playground.aspx ）の「テンプレートを選択＞20sceneサンプル」等から確認できます
-+ 今までに公開されているスタッフ作・参加者様作のシナリオはこちら（https://www.web-deli.com/sorcerian/text/scena.aspx ）
++ サンプルシナリオは、「[New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)」の「テンプレートを選択＞20sceneサンプル」等から確認できます
++ [今までに公開されているスタッフ作・参加者様作のシナリオ](https://www.web-deli.com/sorcerian/text/scena.aspx)
 
-**※「作成したシナリオの保存・ダウンロード方法」と「保存したシナリオを読み込む方法」は[こちら](https://github.com/snext1220/stext/wiki/New-Playground%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E8%A8%98%E5%BF%B5%E4%BC%81%E7%94%BB%E3%80%8C%E3%83%97%E3%83%AC%E3%82%B0%E3%83%A9100%E7%A5%AD%E3%80%8D%E5%9F%B7%E7%AD%86%E8%80%85%E5%8B%9F%E9%9B%86%EF%BC%81#%E4%BD%9C%E6%88%90%E3%81%97%E3%81%9F%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E3%81%AE%E4%BF%9D%E5%AD%98%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E6%96%B9%E6%B3%95)をご参照ください**
+**※New Playgroundの使い方については、[ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)をご参照ください**
 
 ***
 ### 公開予定
@@ -51,6 +51,7 @@
 + 以降、1本/月で掲載予定
 
 シナリオ公開の日程が決定した後、シナリオ提出締め切りを決定します。
+
 提出締め切りは、公開予定日の10日前程度を目安に考えています。
 
 ***
@@ -63,8 +64,8 @@
 
 ***
 ### 今までのSText企画
-+ 現在募集中のシナリオ企画（https://www.web-deli.com/sorcerian/text/recruit.aspx#basic ）
-+ 現在公開中のシナリオ一覧（https://www.web-deli.com/sorcerian/text/scena.aspx ）
++ [現在募集中のシナリオ企画](https://www.web-deli.com/sorcerian/text/recruit.aspx#basic)
++ [現在公開中のシナリオ一覧](https://www.web-deli.com/sorcerian/text/scena.aspx)
 
 #### ミニミニ30祭（現在募集中！）
 ![text_mini_bosyutopbanner](https://user-images.githubusercontent.com/42646342/64076170-4dc39900-ccfc-11e9-87a3-b2c1481c8397.png)
@@ -76,32 +77,8 @@
 ![stext_dm2_banner](https://user-images.githubusercontent.com/42646342/64076192-95e2bb80-ccfc-11e9-9358-6fa06aff8c4c.png)
 
 ***
-### 作成したシナリオの保存・ダウンロード方法
-1. ![pg_dl](https://user-images.githubusercontent.com/42646342/64076459-2a9ae880-cd00-11e9-8be7-311042637ae8.png)（シナリオを保存）をクリックします
-2. パソコンにシナリオを保存する場合は、「.xml（Scenario data）」を選択します
-
-　　※お使いのブラウザーにシナリオを保存する場合は、「ブラウザーに保存」を選択します
-
-3. 「scenario.xml」がダウンロードされます
-
-　　※ブラウザーに保存した場合は、シナリオ（ファイル）がダウンロードされません）
-
-***
-### 保存したシナリオを読み込む方法
-**※パソコンに保存した場合**
-
-1. ![pg_filter](https://user-images.githubusercontent.com/42646342/64076686-c299d180-cd02-11e9-8a93-44cd26d1c6a6.png)（シナリオをインポート）をクリックします
-2. 「scenario.xml」を選択して「開く」をクリックします
-3. シナリオの作成を再開できます
-
-**※ブラウザー上に保存した場合**
-
-1. 「テンプレートを選択＞マイストレージ」を選択します
-2. シナリオの作成を再開できます
-
-***
 ### シナリオ作成方法の一例
-New Playground（New Pg）とエディターを併用した作成方法の例です。
+[New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)（New Pg）とエディターを併用した作成方法の例です。
 
 1. NewPgでフローチャートを作成する
 2. NewPgからscenario.xmlにエクスポートする
