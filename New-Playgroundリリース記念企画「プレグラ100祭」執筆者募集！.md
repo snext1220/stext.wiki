@@ -12,7 +12,7 @@
 + [ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)
 + [New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)
 
-![NewPlayground_02](https://user-images.githubusercontent.com/42646342/64076293-0dfdb100-ccfe-11e9-8fb8-c3e6d5623480.png)
+<img src="https://user-images.githubusercontent.com/42646342/64076293-0dfdb100-ccfe-11e9-8fb8-c3e6d5623480.png" width="50%">
 
 ***
 ### 概要
