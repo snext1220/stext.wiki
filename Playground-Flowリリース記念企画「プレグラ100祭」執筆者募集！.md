@@ -1,16 +1,16 @@
 ### はじめに
-**ソーサリアン Text（※1）では、New Playground（※2）リリースを記念して、100シーンの中編ゲームブックを作成中です。
+**ソーサリアン Text（※1）では、Playground Flow（※2）リリースを記念して、100シーンの中編ゲームブックを作成中です。
 ご一緒に執筆くださる方を募集しています。**
 
-![pg100](https://user-images.githubusercontent.com/42646342/65042945-edd42000-d994-11e9-9608-6df8969d010d.png)
+![pg100](https://user-images.githubusercontent.com/42646342/65389591-c3b69f80-dd92-11e9-9767-2eff26c0f51b.png)
 
 ※1）「ソーサリアンText」（略称：SText）は、原作ソーサリアンの世界を古典的なゲームブックの形式で再現しようという試みです。
 原作30年を記念して、有志によって作成されました。詳しくは、こちらを参照下さい。
 + [SORCERIAN Text（サイト）](https://www.web-deli.com/sorcerian/next/stext.aspx)
 
-※2）「New Playground」（略称：プレグラ）とは、ブラウザー上で動作するシナリオ実行環境のことです。シナリオのストーリー全体の流れをフローチャートで確認しながらシナリオを作成することができます。詳しくは、こちらを参照下さい。
+※2）「Playground Flow（旧名：New Playground）」（略称：プレグラ）とは、ブラウザー上で動作するシナリオ実行環境のことです。シナリオのストーリー全体の流れをフローチャートで確認しながらシナリオを作成することができます。詳しくは、こちらを参照下さい。
 + [ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)
-+ [New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)
++ [Playground Flow](https://www.web-deli.com/sorcerian/text/playground.aspx)
 
 <img src="https://user-images.githubusercontent.com/42646342/64076293-0dfdb100-ccfe-11e9-8fb8-c3e6d5623480.png" width="50%">
 
@@ -19,7 +19,7 @@
 
 「**[プレグラ100祭](https://www.web-deli.com/sorcerian/text/recruit.aspx#pg100)**（正式名称：Playground100祭）」は、以下のような内容の企画です。
 
-+ [New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)やテキストエディターなどのツールを使ってシナリオを作成します
++ [Playground Flow](https://www.web-deli.com/sorcerian/text/playground.aspx)やテキストエディターなどのツールを使ってシナリオを作成します
 + シナリオのテーマは、自由（フリーテーマ）です
 + シナリオの長さは、80～150パラグラフ程度（中編）です
 + 企画参加者様は、常時募集しています（いつでも参加OKです）
@@ -28,20 +28,20 @@
 ### 応募要項
 
 + シナリオを作成し易いツールなどを使用してシナリオを作成する
-  + New Playgroundの使用を推奨していますが、メモ帳などのテキストエディターを使用しても構いません
-  + 「[メモ帳とNew Playgroundを併用する](https://github.com/snext1220/stext/wiki/New-Playground%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E8%A8%98%E5%BF%B5%E4%BC%81%E7%94%BB%E3%80%8C%E3%83%97%E3%83%AC%E3%82%B0%E3%83%A9100%E7%A5%AD%E3%80%8D%E5%9F%B7%E7%AD%86%E8%80%85%E5%8B%9F%E9%9B%86%EF%BC%81#%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95%E3%81%AE%E4%B8%80%E4%BE%8B)」など、シナリオの作成方法やツールは、ご自分に合ったものを自由にお選びください（※リンク先にシナリオ作成方法の一例あり）
+  + Playground Flowの使用を推奨していますが、メモ帳などのテキストエディターを使用しても構いません
+  + 「[メモ帳とPlayground Flowを併用する](https://github.com/snext1220/stext/wiki/New-Playground%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E8%A8%98%E5%BF%B5%E4%BC%81%E7%94%BB%E3%80%8C%E3%83%97%E3%83%AC%E3%82%B0%E3%83%A9100%E7%A5%AD%E3%80%8D%E5%9F%B7%E7%AD%86%E8%80%85%E5%8B%9F%E9%9B%86%EF%BC%81#%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA%E4%BD%9C%E6%88%90%E6%96%B9%E6%B3%95%E3%81%AE%E4%B8%80%E4%BE%8B)」など、シナリオの作成方法やツールは、ご自分に合ったものを自由にお選びください（※リンク先にシナリオ作成方法の一例あり）
 + シナリオのテーマは、自由（フリーテーマ）
 + 分量は、80～150パラグラフ
   + 大まかな目安なので、この範囲でなくても構いません
 + その他詳細は、応募後にご説明いたします
-  + 「New Playgroundの使い方が分からない」などお悩みの場合も気軽にスタッフにご相談ください
+  + 「Playground Flowの使い方が分からない」などお悩みの場合も気軽にスタッフにご相談ください
 
-**※New Playgroundの機能については、[ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)をご参照ください**
+**※Playground Flowの機能については、[ソーサリアンText 開発者向けマニュアル（Playground Flow編）](https://sorcerian.hateblo.jp/entry/2019/05/03/211951)をご参照ください**
 
 ***
 ### サンプルシナリオの確認
 
-+ サンプルシナリオは、「[New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)」の「テンプレートを選択＞20sceneサンプル」等から確認できます
++ サンプルシナリオは、「[Playground Flow](https://www.web-deli.com/sorcerian/text/playground.aspx)」の「テンプレートを選択＞20sceneサンプル」等から確認できます
 + [今までに公開されているスタッフ作・参加者様作のシナリオ](https://www.web-deli.com/sorcerian/text/scena.aspx)
 
 ***
@@ -78,13 +78,13 @@
 
 ***
 ### シナリオ作成方法の一例
-[New Playground](https://www.web-deli.com/sorcerian/text/playground.aspx)（New Pg）とエディターを併用した作成方法の例です。
+[Playground Flow](https://www.web-deli.com/sorcerian/text/playground.aspx)（PgFlow）とエディターを併用した作成方法の例です。
 
-1. NewPgでフローチャートを作成する
-2. NewPgからscenario.xmlにエクスポートする
+1. PgFlowでフローチャートを作成する
+2. PgFlowからscenario.xmlにエクスポートする
 3. テキストエディターでストーリーを編集する
 4. 編集したscenario.xmlをNewPgにインポートする
 5. シナリオが正常に遊べるかを確認する（動作テスト）
 6. 以下、シナリオ完成まで1.～5.の繰り返し
 
-フロチャの作成をNewPgに委ね、テキストの入力は使い慣れたエディターに委ねることで、編集の効率を向上できます（すべてをNewPgで作業しなくても構いません！）。
+フロチャの作成をPgFlowに委ね、テキストの入力は使い慣れたエディターに委ねることで、編集の効率を向上できます（すべてをPgFlowで作業しなくても構いません！）。
