@@ -109,8 +109,6 @@ https://prebell.so-net.ne.jp/tips/pre_19060401.html
 + サイズ設定：特になし => サイト側で自動設定されます
 + その他設定：シナ作者さんにてご自由に
 
-【懸案】共有設定することで、他の人が作成したアンケートも参照できるようになります。回答共有の用途スタッフ間のみ共有設定します、か？
-
 id値は、［送信］ボタンからリンクを共有すると、以下のようなURLが表示されます。★～★の部分がid値となります。
 
 https://docs.google.com/forms/d/e/★1FAIpQLSfAL7gm-WCdtzXygPUU6BgIBH2dBEYhEw8zt49VPciqYRpmSg★/viewform?usp=sf_link
